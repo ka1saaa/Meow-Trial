@@ -1,0 +1,1 @@
+Packaging-scope fixture only. The real Windows archival binary is separately built and captured for case 03.

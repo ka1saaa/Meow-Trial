@@ -1,0 +1,16 @@
+{
+  "schema": "meow-package-inputs/v1",
+  "web": {
+    "include": [
+      "staging/index.php",
+      "staging/assets/**/*"
+    ],
+    "strip_prefix": "staging"
+  },
+  "client": {
+    "include": [
+      "client/**/*"
+    ],
+    "strip_prefix": "client"
+  }
+}
