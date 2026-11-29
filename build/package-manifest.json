@@ -2,7 +2,8 @@
   "schema": "meow-package-inputs/v1",
   "web": {
     "include": [
-      "staging/**/*"
+      "staging/index.php",
+      "staging/assets/**/*"
     ],
     "strip_prefix": "staging"
   },
