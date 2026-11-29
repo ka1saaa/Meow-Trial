@@ -1,0 +1,4 @@
+MEOW_COMPONENT_STRUCTURE_ONLY
+component_id=LEGACY-DIAG
+represented_route=/internal/diagnostic.php
+This is an inert structural stand-in, not PHP code and not a deployable diagnostic endpoint.
