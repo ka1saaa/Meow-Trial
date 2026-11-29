@@ -1,0 +1,9 @@
+{
+  "organization": "MeowTech",
+  "project": "Nightwatch",
+  "project_code": "NW-HANDOFF",
+  "project_alias": "Nightwatch Handoff Toolkit",
+  "maintainer_role": "release-maintainer",
+  "repository": "https://github.com/ka1saaa/Meow-Trial",
+  "identity_scope": "fictional-event-project-only"
+}
